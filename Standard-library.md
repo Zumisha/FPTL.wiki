@@ -90,10 +90,14 @@ If you need a sequential calculation, use the construct ([1] .not -> [2], true) 
 ([1]).**toString**
 
 -------------------------------------
-### Input Output.
+### Input-Output.
 
 **print** - Prints an element or a tuple of elements to the console.
-**printType** - Prints to the console the element type or tuple of the element types of the tuple.
+
+**printType** - Prints the element type or tuple of the element types to the console.
+
 ([1]).**readFile** - Reads a file on the path [1] to a string and returns it. In case of failure, returns undefined.
+
 ([1] * [2]).**createFile** - Create or clear a file along the path [2] and write the value [1] to it. Removes the read-only attribute. If successful, returns true, otherwise false.
+
 ([1] * [2]).**appendFile** - Write the value [1] to the end of the file along the path [2]. Removes the read-only attribute. If successful, returns true, otherwise false.
