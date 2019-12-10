@@ -86,7 +86,9 @@ If you need a sequential calculation, use the construct ([1] .not -> [2], true) 
 ### Type conversions.
 
 ([1]).**toInt**
+
 ([1]).**toReal**
+
 ([1]).**toString**
 
 -------------------------------------
