@@ -98,7 +98,7 @@ If you need a sequential calculation, use the construct ([1] .not -> [2], true) 
 
 **printType** - Prints the element type or tuple of the element types to the console.
 
-([1]).**readFile** - Reads a file on the path [1] to a string and returns it. In case of failure, returns undefined.
+([1] * [2]).**openFile** - Reads a file on the path [1] to a value of type as value [2]. In case of failure, returns undefined.
 
 ([1] * [2]).**createFile** - Create or clear a file along the path [2] and write the value [1] to it. Removes the read-only attribute. If successful, returns true, otherwise false.
 
